@@ -1,6 +1,6 @@
 # Third-party notices
 
-The MIT licence in `LICENSE` covers the code written for IC9700 Cat Test. The program file `ic9700cattest.exe` also contains the components below. They keep their own licences, and their authors do not endorse this program.
+The MIT licence in `LICENSE` covers the code written for Sky9700Cat. The program file `Sky9700Cat.exe` also contains the components below. They keep their own licences, and their authors do not endorse this program.
 
 | Component | Authors | Licence | Text |
 |---|---|---|---|

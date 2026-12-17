@@ -1,0 +1,7 @@
+lib/
+backup/
+*.exe
+*.lps
+*.ini
+*.dbg
+*.map

@@ -1,4 +1,4 @@
-# IC9700 Cat Test
+# Sky9700Cat
 
 A small Windows program that connects [SkyRoof](https://ve3nea.github.io/SkyRoof/) to an Icom IC-9700 for satellite work. It corrects the downlink and the uplink for Doppler, and the radio display does not flash between MAIN and SUB while you receive.
 
@@ -31,10 +31,10 @@ This program uses that method only while you transmit. While you receive, it wri
 
 1. Download the zip file from the Releases page and extract it to a folder where you can write files. There is no installer. The program is not signed, so Windows may show a SmartScreen warning.
 2. On the radio, open **MENU > SET > Connectors > CI-V**. Set **CI-V Baud Rate** to 115200 and **CI-V USB Port** to Unlink from [REMOTE]. Leave **CI-V Address** at A2h. Echo back and transceive OFF are recommended.
-3. Start `ic9700cattest.exe`, choose the COM port and press **Connect**. The message field should show `RPRT 0`. If it does not, press Disconnect and try the other COM port of the radio. The program remembers the port, so next time you only press **Connect**.
+3. Start `Sky9700Cat.exe`, choose the COM port and press **Connect**. The message field should show `RPRT 0`. If it does not, press Disconnect and try the other COM port of the radio. The program remembers the port, so next time you only press **Connect**.
 4. In SkyRoof, open **Tools > Settings > CAT Control**. In both **RX CAT** and **TX CAT** set Host to 127.0.0.1 and TCP Port to 4532, then tick **Enabled**. Do not run skycatd or rigctld on the same port.
 
-The [user manual (PDF)](docs/IC9700CatTest_User_Manual.pdf) explains the window, the settings file, a satellite pass step by step, and troubleshooting.
+The [user manual (PDF)](docs/Sky9700Cat_User_Manual.pdf) explains the window, the settings file, a satellite pass step by step, and troubleshooting.
 
 ## Reporting problems
 
@@ -49,7 +49,7 @@ Reports of passes that went well are welcome too.
 
 ## Building from source
 
-You need Lazarus (4.8 was used, with FPC 3.2.2, 64-bit Windows) and three packages from the Online Package Manager: **lNet**, **LazSerial** and **Industrial**. Open `src/ic9700cattest.lpi` and choose **Run > Build**.
+You need Lazarus (4.8 was used, with FPC 3.2.2, 64-bit Windows) and three packages from the Online Package Manager: **lNet**, **LazSerial** and **Industrial**. Open `src/Sky9700Cat.lpi` and choose **Run > Build**.
 
 ## Licence
 
