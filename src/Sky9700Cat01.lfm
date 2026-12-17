@@ -4,7 +4,7 @@ object Form1: TForm1
   Top = 271
   Width = 399
   BorderStyle = bsSingle
-  Caption = 'Sky9700Cat v 1.5 by IV3ZXF-2026'
+  Caption = 'Sky9700Cat v 1.5.1 by IV3ZXF-2026'
   ClientHeight = 195
   ClientWidth = 399
   FormStyle = fsSystemStayOnTop

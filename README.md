@@ -2,7 +2,7 @@
 
 A small Windows program that connects [SkyRoof](https://ve3nea.github.io/SkyRoof/) to an Icom IC-9700 for satellite work. It corrects the downlink and the uplink for Doppler, and the radio display does not flash between MAIN and SUB while you receive.
 
-Free software by IV3ZXF, version 1.5 **beta**.
+Free software by IV3ZXF, version 1.5.1 **beta**.
 
 ![The program in satellite mode, with simulated meter readings](docs/images/main_tx.png)
 
